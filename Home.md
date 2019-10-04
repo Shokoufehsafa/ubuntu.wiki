@@ -6,3 +6,4 @@ Welcome to the ubuntu wiki!
 
 right version of MYSQL module for PHP:
 `apt-get install php7.0-mysql`
+**restart apache**
