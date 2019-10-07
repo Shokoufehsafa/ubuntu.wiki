@@ -15,8 +15,39 @@ privilage:
 
 ### Apache Modules
 Enable rewrite module, in /etc/apache2/sites-available/000-default.conf:
+
+
+
+
+
 `<Directory /var/www/html>
                 Options Indexes FollowSymLinks MultiViews
                 AllowOverride All
                 Require all granted
         </Directory>/etc/apache2/sites-available`
+
+
+
+# Virtual Host
+To create virtual host to host as many domains as you want:
+create new directory:
+`sudo mkdir /var/www/shokoufehsafa.com`
+open etc/apache2/sites-available and copy 000-default.conf and name it example.com and copy this part above the error log command:
+`
+
+        ServerAlias www.baharehsafa.com
+        DocumentRoot /var/www/baharehsafa
+        ServerAdmin admin@baharehsafa.com
+        <Directory /var/www/baharehsafa.com>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride All
+                Require all granted
+        </Directory>`
+make sure you have 777 access by running this command:
+` sudo chmod -R 777 /var/www` 
+and check the status by this command:
+` stat -c %a /var/www`
+run this command to enable the website through Apache:
+`sudo a2ensite baharehsafa.com.conf`
+and disable all other which are not used:
+`sudo a2dissite 000-default.conf`
