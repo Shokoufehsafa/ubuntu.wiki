@@ -26,7 +26,8 @@ Enable rewrite module, in /etc/apache2/sites-available/000-default.conf:
                 Require all granted
         </Directory>/etc/apache2/sites-available`
 
-
+To get the status of apache2 in Ubuntu:
+`sudo systemctl status apache2`
 
 # Virtual Host
 To create virtual host to host as many domains as you want:
