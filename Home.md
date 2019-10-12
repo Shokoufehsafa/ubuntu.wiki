@@ -5,6 +5,9 @@ Welcome to the ubuntu wiki!
 
 ### MYSQL
 ```sudo apt-get install mysql-server```
+```sudo mysql_secure_installation```
+## Install PHP
+```sudo apt-get install php libapache2-mod-php```
 right version of MYSQL module for PHP:
 `apt-get install php7.0-mysql`
 <br>
