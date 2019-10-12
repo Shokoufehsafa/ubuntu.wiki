@@ -4,6 +4,7 @@ Welcome to the ubuntu wiki!
 `mysql -u username -p database_name < file.sql`
 
 ### MYSQL
+```sudo apt-get install mysql-server```
 right version of MYSQL module for PHP:
 `apt-get install php7.0-mysql`
 <br>
