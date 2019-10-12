@@ -1,4 +1,8 @@
 Welcome to the ubuntu wiki!
+
+```sudo apt-get update```
+```sudo apt-get install apache2```
+change the security group in the instance
 ### MySQL Command to Import files
 
 `mysql -u username -p database_name < file.sql`
