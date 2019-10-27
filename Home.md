@@ -15,6 +15,10 @@ change the security group in the instance
 right version of MYSQL module for PHP:
 `apt-get install php7.0-mysql`
 <br>
+
+
+Decompress the tar file in ubuntu:
+`tar -zxf mysql-connector-java-5.1.48.tar.gz`
 **restart apache**
 `CREATE USER 'username'@'localhost' IDENTIFIED BY 'the_password';`
 privilage: 
