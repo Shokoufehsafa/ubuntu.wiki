@@ -64,3 +64,7 @@ run this command to enable the website through Apache:
 `sudo a2ensite baharehsafa.com.conf`
 and disable all other which are not used:
 `sudo a2dissite 000-default.conf`
+
+
+To create nested directories:
+```sudo mkdir -p /hadoop_basic/hdfs```
