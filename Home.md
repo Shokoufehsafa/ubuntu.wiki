@@ -68,3 +68,8 @@ and disable all other which are not used:
 
 To create nested directories:
 ```sudo mkdir -p /hadoop_basic/hdfs```
+
+
+
+To disable firewall:
+```sudo ufw disable```
