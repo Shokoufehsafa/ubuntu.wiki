@@ -76,3 +76,7 @@ To disable firewall:
 ### remove java
 
 ```sudo apt-get autoremove openjdk-7-jre```
+
+
+### Copy file from local to remote server
+```scp -i /Users/piotr.koper/Downloads/big_data_new.pem /Users/piotr.koper/Downloads/big_data_new.pem ubuntu@ec2-54-166-243-232.compute-1.amazonaws.com:/home/ubuntu/dl```
