@@ -73,3 +73,6 @@ To create nested directories:
 
 To disable firewall:
 ```sudo ufw disable```
+### remove java
+
+```sudo apt-get autoremove openjdk-7-jre```
