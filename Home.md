@@ -80,3 +80,12 @@ To disable firewall:
 
 ### Copy file from local to remote server
 ```scp -i /Users/piotr.koper/Downloads/big_data_new.pem /Users/piotr.koper/Downloads/big_data_new.pem ubuntu@ec2-54-166-243-232.compute-1.amazonaws.com:/home/ubuntu/dl```
+
+
+### user for the namenode
+
+```export HDFS_NAMENODE_USER="root"
+export HDFS_DATANODE_USER="root"
+export HDFS_SECONDARYNAMENODE_USER="root"
+export YARN_RESOURCEMANAGER_USER="root"
+export YARN_NODEMANAGER_USER="root"```
