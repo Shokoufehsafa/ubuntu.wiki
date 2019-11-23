@@ -58,6 +58,8 @@ open etc/apache2/sites-available and copy 000-default.conf and name it example.c
                 AllowOverride All
                 Require all granted
         </Directory>`
+activate rewrute module for Apache:
+`sudo a2enmod rewrite`
 make sure you have 777 access by running this command:
 ` sudo chmod -R 777 /var/www` 
 and check the status by this command:
