@@ -21,6 +21,8 @@ Decompress the tar file in ubuntu:
 `tar -zxf mysql-connector-java-5.1.48.tar.gz`
 **restart apache**
 `CREATE USER 'username'@'localhost' IDENTIFIED BY 'the_password';`
+if an error occurred when creating user:
+`uninstall plugin validate_password;`
 privilage: 
 `GRANT ALL PRIVILEGES ON *.* TO 'user_name'@'localhost' WITH GRANT OPTION;`
 
