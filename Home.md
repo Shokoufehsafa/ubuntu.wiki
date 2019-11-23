@@ -45,7 +45,7 @@ To get the status of apache2 in Ubuntu:
 To create virtual host to host as many domains as you want:
 create new directory:
 `sudo mkdir /var/www/shokoufehsafa.com`
-open etc/apache2/sites-available and copy 000-default.conf and name it example.com and copy this part above the error log command:
+open etc/apache2/sites-available and copy 000-default.conf and name it example.com by this command `sudo cp -i 000-default.conf example.com.conf` and copy this part above the error log command:
 `
 
         ServerAlias www.baharehsafa.com
